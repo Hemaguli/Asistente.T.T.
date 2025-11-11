@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talento Tech Oriente - Transformando Carreras Tecnológicas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script
+      src="https://unpkg.com/@vapi-ai/client-sdk-react/dist/embed/widget.umd.js"
+      async
+      type="text/javascript"
+    ></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>Talento Tech Oriente</h1>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#bootcamps">Bootcamps</a></li>
+                    <li><a href="#ubicacion">Ubicación</a></li>
+                    <li><a href="#certificaciones">Certificaciones</a></li>
+                    <li><a href="#concursos">Concursos</a></li>
+                    <li><a href="#trabajo">Conexión Laboral</a></li>
+                    <li><a href="#motivaciones">Motivaciones</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Talento Tech Oriente</h1>
+            <p class="hero-subtitle">Formando los profesionales del mañana en tecnología</p>
+            <a href="#servicios" class="btn-primary">Descubre Nuestros Servicios</a>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section id="servicios" class="section">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🎓</div>
+                    <h3>Bootcamps Intensivos</h3>
+                    <p>Programas de formación acelerada en tecnologías de vanguardia con metodología práctica y proyectos reales.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💼</div>
+                    <h3>Conexión Laboral</h3>
+                    <p>Red de empresas tecnológicas y apoyo en la búsqueda de empleo con preparación para entrevistas técnicas.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏆</div>
+                    <h3>Certificaciones</h3>
+                    <p>Certificaciones reconocidas en la industria que validan tus conocimientos y habilidades técnicas.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🤝</div>
+                    <h3>Mentoría Personalizada</h3>
+                    <p>Acompañamiento individualizado con mentores experimentados en la industria tecnológica.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🌐</div>
+                    <h3>Comunidad Tech</h3>
+                    <p>Acceso a una comunidad activa de profesionales, networking y eventos exclusivos.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📚</div>
+                    <h3>Recursos de Aprendizaje</h3>
+                    <p>Materiales actualizados, biblioteca digital y acceso a plataformas de práctica continua.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootcamps Section -->
+    <section id="bootcamps" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Nuestros Bootcamps</h2>
+            <div class="bootcamps-grid">
+                <div class="bootcamp-card">
+                    <div class="bootcamp-header">
+                        <h3>Desarrollo Web Full Stack</h3>
+                        <span class="duration">16 semanas</span>
+                    </div>
+                    <div class="bootcamp-content">
+                        <p class="bootcamp-description">Domina tecnologías frontend y backend para crear aplicaciones web completas.</p>
+                        <ul class="bootcamp-tech">
+                            <li>HTML5, CSS3, JavaScript</li>
+                            <li>React, Node.js</li>
+                            <li>Bases de datos SQL y NoSQL</li>
+                            <li>APIs RESTful</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bootcamp-card">
+                    <div class="bootcamp-header">
+                        <h3>Ciencia de Datos</h3>
+                        <span class="duration">20 semanas</span>
+                    </div>
+                    <div class="bootcamp-content">
+                        <p class="bootcamp-description">Analiza datos y construye modelos predictivos con machine learning.</p>
+                        <ul class="bootcamp-tech">
+                            <li>Python, R</li>
+                            <li>Pandas, NumPy</li>
+                            <li>Machine Learning</li>
+                            <li>Visualización de Datos</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bootcamp-card">
+                    <div class="bootcamp-header">
+                        <h3>Desarrollo Móvil</h3>
+                        <span class="duration">14 semanas</span>
+                    </div>
+                    <div class="bootcamp-content">
+                        <p class="bootcamp-description">Crea aplicaciones móviles nativas e híbridas para iOS y Android.</p>
+                        <ul class="bootcamp-tech">
+                            <li>React Native, Flutter</li>
+                            <li>Swift, Kotlin</li>
+                            <li>UI/UX Mobile</li>
+                            <li>APIs y Backend</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bootcamp-card">
+                    <div class="bootcamp-header">
+                        <h3>Ciberseguridad</h3>
+                        <span class="duration">18 semanas</span>
+                    </div>
+                    <div class="bootcamp-content">
+                        <p class="bootcamp-description">Protege sistemas y datos con técnicas avanzadas de seguridad informática.</p>
+                        <ul class="bootcamp-tech">
+                            <li>Ethical Hacking</li>
+                            <li>Análisis de Vulnerabilidades</li>
+                            <li>Seguridad de Redes</li>
+                            <li>Compliance y Auditoría</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bootcamp-card">
+                    <div class="bootcamp-header">
+                        <h3>DevOps y Cloud</h3>
+                        <span class="duration">12 semanas</span>
+                    </div>
+                    <div class="bootcamp-content">
+                        <p class="bootcamp-description">Automatiza despliegues y gestiona infraestructura en la nube.</p>
+                        <ul class="bootcamp-tech">
+                            <li>Docker, Kubernetes</li>
+                            <li>AWS, Azure, GCP</li>
+                            <li>CI/CD</li>
+                            <li>Infraestructura como Código</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bootcamp-card">
+                    <div class="bootcamp-header">
+                        <h3>UI/UX Design</h3>
+                        <span class="duration">10 semanas</span>
+                    </div>
+                    <div class="bootcamp-content">
+                        <p class="bootcamp-description">Diseña experiencias de usuario excepcionales y interfaces intuitivas.</p>
+                        <ul class="bootcamp-tech">
+                            <li>Figma, Adobe XD</li>
+                            <li>Design Thinking</li>
+                            <li>Prototipado</li>
+                            <li>User Research</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-info">
+                <h3>📅 Formatos de Duración</h3>
+                <div class="timeline-grid">
+                    <div class="timeline-item">
+                        <h4>Intensivo</h4>
+                        <p>Lunes a Viernes, 8 horas diarias</p>
+                        <span class="timeline-badge">Tiempo completo</span>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>Part-Time</h4>
+                        <p>Noches y fines de semana</p>
+                        <span class="timeline-badge">Tiempo parcial</span>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>Online</h4>
+                        <p>Clases en vivo y contenido asíncrono</p>
+                        <span class="timeline-badge">Flexible</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ubicación Section -->
+    <section id="ubicacion" class="section">
+        <div class="container">
+            <h2 class="section-title">Nuestra Ubicación</h2>
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="location-card">
+                        <h3>📍 Sede Principal</h3>
+                        <div class="address">
+                            <p><strong>Dirección:</strong></p>
+                            <p id="address-line1">Av. 3 Este # 13-33</p>
+                            <p id="address-line2">B. Los Caobos</p>
+                            <p id="address-line3">Cúcuta, Norte de Santander</p>
+                        </div>
+                        <div class="contact-info">
+                            <p><strong>📞 Teléfono:</strong> 311 2395281</p>
+                            <p><strong>✉️ Email:</strong> info@talentotechoriente.com</p>
+                            <p><strong>🕒 Horario:</strong> Lunes a Viernes, 9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="location-features">
+                        <h3>Instalaciones</h3>
+                        <ul>
+                            <li>✅ Aulas equipadas con tecnología de punta</li>
+                            <li>✅ Laboratorios de práctica</li>
+                            <li>✅ Espacios colaborativos</li>
+                            <li>✅ Áreas de descanso y networking</li>
+                            <li>✅ Biblioteca tecnológica</li>
+                            <li>✅ Conexión a internet de alta velocidad</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- 
+                    Para actualizar el mapa:
+                    1. Ve a Google Maps y busca tu dirección
+                    2. Haz clic en "Compartir" → "Insertar un mapa"
+                    3. Copia la URL del iframe y reemplaza el src de abajo
+                -->
+                <div class="map-container">
+                    <iframe 
+                        id="google-map"
+                        src="https://www.google.com/maps?q=Av.+3+Este+%2313-33,+Los+Caobos,+C%C3%BAcuta,+Norte+de+Santander&output=embed"
+                        width="100%" 
+                        height="100%" 
+                        style="border:0; border-radius: 15px;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Ubicación Talento Tech Oriente - Cúcuta">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificaciones Section -->
+    <section id="certificaciones" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Certificaciones</h2>
+            <div class="certifications-grid">
+                <div class="cert-card">
+                    <div class="cert-icon">🎖️</div>
+                    <h3>Certificado de Finalización</h3>
+                    <p>Reconocimiento oficial al completar cualquier bootcamp con proyectos y evaluaciones aprobadas.</p>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">⭐</div>
+                    <h3>Certificado de Excelencia</h3>
+                    <p>Para estudiantes destacados que superan el 90% de las evaluaciones y proyectos.</p>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">🏅</div>
+                    <h3>Certificaciones de Industria</h3>
+                    <p>Preparación y apoyo para certificaciones reconocidas internacionalmente (AWS, Google, Microsoft, etc.)</p>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">📜</div>
+                    <h3>Portfolio Certificado</h3>
+                    <p>Validación de proyectos reales que demuestran tus habilidades prácticas en un portafolio profesional.</p>
+                </div>
+            </div>
+            <div class="cert-benefits">
+                <h3>Beneficios de Nuestras Certificaciones</h3>
+                <ul class="benefits-list">
+                    <li>✅ Reconocidas por empresas tecnológicas líderes</li>
+                    <li>✅ Aumentan tu perfil profesional en LinkedIn</li>
+                    <li>✅ Verificables digitalmente mediante blockchain</li>
+                    <li>✅ Válidas para procesos de contratación</li>
+                    <li>✅ Actualización continua de contenido</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Concursos Section -->
+    <section id="concursos" class="section">
+        <div class="container">
+            <h2 class="section-title">Participación en Concursos de Habilidades</h2>
+            <div class="competitions-content">
+                <div class="competition-intro">
+                    <p class="intro-text">En Talento Tech Oriente, fomentamos la participación en competencias tecnológicas que permiten a nuestros estudiantes demostrar sus habilidades y conectarse con la comunidad tech global.</p>
+                </div>
+                <div class="competitions-grid">
+                    <div class="competition-card">
+                        <h3>🏆 Hackathons</h3>
+                        <p>Participamos regularmente en hackathons locales e internacionales donde nuestros estudiantes desarrollan soluciones innovadoras en tiempo récord.</p>
+                        <ul>
+                            <li>Hackathons mensuales internos</li>
+                            <li>Competencias regionales</li>
+                            <li>Hackathons internacionales</li>
+                        </ul>
+                    </div>
+                    <div class="competition-card">
+                        <h3>💻 Competencias de Programación</h3>
+                        <p>Preparamos equipos para competencias como CodeForces, HackerRank, LeetCode Contests y competencias universitarias.</p>
+                        <ul>
+                            <li>Entrenamiento semanal</li>
+                            <li>Equipos competitivos</li>
+                            <li>Rankings y reconocimientos</li>
+                        </ul>
+                    </div>
+                    <div class="competition-card">
+                        <h3>🤖 Competencias de IA/ML</h3>
+                        <p>Participación en Kaggle, DrivenData y otras plataformas de machine learning con proyectos reales y datasets del mundo real.</p>
+                        <ul>
+                            <li>Desafíos mensuales</li>
+                            <li>Equipos de data science</li>
+                            <li>Mentoría especializada</li>
+                        </ul>
+                    </div>
+                    <div class="competition-card">
+                        <h3>🎨 Competencias de Diseño</h3>
+                        <p>Concursos de UI/UX donde nuestros estudiantes presentan diseños innovadores y soluciones centradas en el usuario.</p>
+                        <ul>
+                            <li>Design Challenges</li>
+                            <li>Behance Portfolio Reviews</li>
+                            <li>Premios a la innovación</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="achievements">
+                    <h3>Logros Destacados</h3>
+                    <div class="achievements-grid">
+                        <div class="achievement-item">
+                            <span class="achievement-number">50+</span>
+                            <p>Concursos participados</p>
+                        </div>
+                        <div class="achievement-item">
+                            <span class="achievement-number">25+</span>
+                            <p>Premios obtenidos</p>
+                        </div>
+                        <div class="achievement-item">
+                            <span class="achievement-number">200+</span>
+                            <p>Estudiantes participantes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conexión Laboral Section -->
+    <section id="trabajo" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Opciones de Conexión Laboral</h2>
+            <div class="job-connection-content">
+                <div class="job-intro">
+                    <p>Nuestro compromiso no termina al graduarte. Te ayudamos a encontrar tu primer trabajo en tecnología o a dar el siguiente paso en tu carrera.</p>
+                </div>
+                <div class="job-options-grid">
+                    <div class="job-option-card">
+                        <div class="job-icon">🤝</div>
+                        <h3>Red de Empresas</h3>
+                        <p>Conectamos directamente con más de 100 empresas tecnológicas que buscan talento graduado de nuestros bootcamps.</p>
+                        <ul>
+                            <li>Startups innovadoras</li>
+                            <li>Empresas tecnológicas establecidas</li>
+                            <li>Consultorías internacionales</li>
+                        </ul>
+                    </div>
+                    <div class="job-option-card">
+                        <div class="job-icon">📝</div>
+                        <h3>Preparación para Entrevistas</h3>
+                        <p>Workshops intensivos de preparación técnica y conductual para entrevistas en empresas tecnológicas.</p>
+                        <ul>
+                            <li>Mock interviews</li>
+                            <li>Code challenges practice</li>
+                            <li>Soft skills training</li>
+                        </ul>
+                    </div>
+                    <div class="job-option-card">
+                        <div class="job-icon">💼</div>
+                        <h3>Bolsa de Trabajo</h3>
+                        <p>Acceso exclusivo a nuestra plataforma de empleo con oportunidades actualizadas diariamente.</p>
+                        <ul>
+                            <li>Ofertas exclusivas para graduados</li>
+                            <li>Filtros personalizados</li>
+                            <li>Alertas de nuevas oportunidades</li>
+                        </ul>
+                    </div>
+                    <div class="job-option-card">
+                        <div class="job-icon">🎯</div>
+                        <h3>Career Coaching</h3>
+                        <p>Sesiones individuales con coaches de carrera para definir tu trayectoria profesional y objetivos.</p>
+                        <ul>
+                            <li>Desarrollo de perfil profesional</li>
+                            <li>Estrategias de networking</li>
+                            <li>Negociación salarial</li>
+                        </ul>
+                    </div>
+                    <div class="job-option-card">
+                        <div class="job-icon">🚀</div>
+                        <h3>Programas de Pasantías</h3>
+                        <p>Oportunidades de prácticas profesionales en empresas partner para ganar experiencia real.</p>
+                        <ul>
+                            <li>Pasantías pagadas</li>
+                            <li>Proyectos reales</li>
+                            <li>Posibilidad de contratación</li>
+                        </ul>
+                    </div>
+                    <div class="job-option-card">
+                        <div class="job-icon">📊</div>
+                        <h3>Estadísticas de Empleo</h3>
+                        <p>Nuestros graduados tienen una tasa de empleabilidad del 85% en los primeros 6 meses post-graduación.</p>
+                        <ul>
+                            <li>85% tasa de empleabilidad</li>
+                            <li>Salarios competitivos</li>
+                            <li>Empresas de primer nivel</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Motivaciones Section -->
+    <section id="motivaciones" class="section">
+        <div class="container">
+            <h2 class="section-title">Nuestras Motivaciones</h2>
+            <div class="motivations-content">
+                <div class="motivation-card large">
+                    <h3>🌟 Nuestra Misión</h3>
+                    <p>Transformar vidas a través de la educación tecnológica de calidad, democratizando el acceso a las mejores oportunidades en la industria tech. Creemos que el talento no tiene fronteras y que cada persona merece la oportunidad de desarrollar una carrera exitosa en tecnología.</p>
+                </div>
+                <div class="motivation-card large">
+                    <h3>🎯 Nuestra Visión</h3>
+                    <p>Ser el referente en formación tecnológica de la región, creando una generación de profesionales preparados para los desafíos del futuro digital. Aspiramos a construir puentes entre el talento local y las oportunidades globales.</p>
+                </div>
+                <div class="motivations-grid">
+                    <div class="motivation-item">
+                        <div class="motivation-icon">💡</div>
+                        <h4>Innovación Constante</h4>
+                        <p>Actualizamos constantemente nuestros programas para estar al día con las últimas tendencias tecnológicas.</p>
+                    </div>
+                    <div class="motivation-item">
+                        <div class="motivation-icon">🌍</div>
+                        <h4>Impacto Social</h4>
+                        <p>Contribuimos al desarrollo de nuestra región formando profesionales que transforman sus comunidades.</p>
+                    </div>
+                    <div class="motivation-item">
+                        <div class="motivation-icon">🤝</div>
+                        <h4>Comunidad</h4>
+                        <p>Construimos una red de apoyo donde estudiantes, graduados y mentores crecen juntos.</p>
+                    </div>
+                    <div class="motivation-item">
+                        <div class="motivation-icon">⚡</div>
+                        <h4>Resultados Rápidos</h4>
+                        <p>Nuestro modelo intensivo permite a los estudiantes cambiar de carrera en meses, no años.</p>
+                    </div>
+                    <div class="motivation-item">
+                        <div class="motivation-icon">🎓</div>
+                        <h4>Educación de Calidad</h4>
+                        <p>Métodos pedagógicos probados y un enfoque práctico que garantiza el aprendizaje real.</p>
+                    </div>
+                    <div class="motivation-item">
+                        <div class="motivation-icon">🚀</div>
+                        <h4>Crecimiento Profesional</h4>
+                        <p>No solo te enseñamos a programar, te preparamos para una carrera exitosa y duradera.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Talento Tech Oriente</h3>
+                    <p>Formando los profesionales del futuro en tecnología.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#bootcamps">Bootcamps</a></li>
+                        <li><a href="#certificaciones">Certificaciones</a></li>
+                        <li><a href="#trabajo">Conexión Laboral</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>📧 info@talentotechoriente.com</p>
+                    <p>📞 +1 (XXX) XXX-XXXX</p>
+                    <p>📍 Región del Oriente</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Facebook</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Talento Tech Oriente. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+    <!-- Vapi Widget -->
+    <vapi-widget assistant-id="14176176-a172-41d3-a562-228da0cd150b" public-key="5ea6d53c-4eb0-494a-abfc-c7588b1213bb"></vapi-widget>
+</body>
+</html>
+
+
